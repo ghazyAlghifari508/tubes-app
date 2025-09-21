@@ -1,0 +1,56 @@
+
+.rain {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 10;
+  }
+  
+  .drop {
+    position: absolute;
+    top: -10%;
+    width: 2px;
+    height: 15px;
+    background: rgb(255, 255, 255);
+    animation: fall linear infinite;
+    box-shadow: white 0 0 12px;
+    z-index: 10;
+  }
+  
+  @keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+  } 
+
+#mainNav {
+    transition: background-color 0.3s ease;
+}
+
+#mainNav {
+transition: all 0.5s ease;
+}
+
+#mainNav.scrolled {
+background-color: rgb(253, 88, 88);
+}
+
+#mainNav.scrolled .nav-item {
+color: #ffffff; 
+}
+#mainNav.scrolled .burger-item {
+color: #ffffff; 
+}
+#mainNav.scrolled .logo-item {
+color: #f8f8f8; 
+}
+#mainNav.scrolled .img {
+  color: #1f2937;
+}
+
+#mainNav.scrolled .nav-item:hover {
+color: #94969b; 
+}
